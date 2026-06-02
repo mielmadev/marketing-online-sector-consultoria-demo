@@ -4,6 +4,7 @@
 [![Curso Oficial](https://img.shields.io/badge/Curso-Marketing_Online-orange)](#)
 [![Tema](https://img.shields.io/badge/Tema-Consultoría-green)](#)
 [![Formato](https://img.shields.io/badge/Formato-Markdown-purple)](#)
+[![Documentación PDF](https://img.shields.io/badge/Documentación-PDF-red)](https://mielmadev.github.io/mielmadev/images/pdf/Marketing-online.pdf)
 
 > *"El marketing digital no se trata solo de las herramientas que usas, sino de cómo conectas con las personas, mides los resultados y adaptas tu estrategia en un mundo que cambia cada día."*
 
